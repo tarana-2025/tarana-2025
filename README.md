@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Tarana 👋
 
-<!--
-**tarana-2025/tarana-2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Technical Recruiter | AI Learner | Building AI-Powered Solutions
 
-Here are some ideas to get you started:
+I have 10+ years of professional experience in education and 2 years in technical recruitment. Currently, I am transitioning into AI-powered freelance work while learning practical applications of Generative AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Focused On
+
+* Prompt Engineering
+* AI Content Creation
+* Technical Recruitment
+* GitHub Portfolio Development
+* AI Productivity Tools
+* Freelance Project Building
+
+## Featured Repositories
+
+### Prompt Engineering Notes
+
+A collection of prompt engineering concepts, techniques, examples, and learning notes.
+
+### Tech Hiring Notes
+
+Recruitment strategies, sourcing methods, hiring frameworks, and practical talent acquisition insights.
+
+### AI Freelance Projects
+
+Projects and experiments showcasing the use of AI tools for real-world freelance and productivity applications.
+
+## Professional Background
+
+* 10+ Years in Education & Training
+* 2 Years in Technical Recruitment
+* Candidate Sourcing & Screening
+* LinkedIn Recruiting
+* Talent Acquisition
+
+## Current Goal
+
+To build a strong portfolio of AI-powered projects and establish a successful remote freelance career.
+
+## Connect With Me
+
+LinkedIn: linkedin.com/in/tarana-matloob-277196189
+
+GitHub: https://github.com/tarana-2025
+
+*"Learning, building, and growing one project at a time."*
+
+
