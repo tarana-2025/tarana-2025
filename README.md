@@ -2,7 +2,7 @@
 
 ### Technical Recruiter | AI Learner | Building AI-Powered Solutions
 
-I have 10+ years of professional experience in education and 2 years in technical recruitment. Currently, I am transitioning into AI-powered freelance work while learning practical applications of Generative AI.
+Freelance technical recruiter — AI/ML, Data Engineering, Software Engineering hiring. 2 years in technical recruiting, sourcing for early-stage AI startups. Currently, I am transitioning into AI-powered freelance work while learning practical applications of Generative AI.
 
 ## What I'm Focused On
 
@@ -29,7 +29,7 @@ Projects and experiments showcasing the use of AI tools for real-world freelance
 
 ## Professional Background
 
-* 10+ Years in Education & Training
+
 * 2 Years in Technical Recruitment
 * Candidate Sourcing & Screening
 * LinkedIn Recruiting
